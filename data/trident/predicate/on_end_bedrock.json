@@ -6,7 +6,7 @@
 			"dimension": "minecraft:the_end",
 			"block": {
 				"blocks": [
-					"minecraft:bedrock"
+					"minecraft:obsidian"
 				]
 			}
 		}
