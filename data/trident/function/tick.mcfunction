@@ -40,8 +40,8 @@ function ender_dragon:exe
 
 execute unless score started server matches 10.. run function trident:before_dragon_tick
 execute unless score started server matches 10.. run difficulty normal
-execute unless score started server matches 10.. run gamerule playersSleepingPercentage 101
-execute if score started server matches 10.. run gamerule playersSleepingPercentage 50
+#execute unless score started server matches 10.. run gamerule playersSleepingPercentage 101
+#execute if score started server matches 10.. run gamerule playersSleepingPercentage 50
 execute if score started server matches 10.. run difficulty hard
 
 
