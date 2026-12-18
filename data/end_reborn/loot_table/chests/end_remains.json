@@ -191,11 +191,6 @@
               }
             }
           ],
-          "weight": 7
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:totem_of_undying",
           "weight": 20
         }
       ],
