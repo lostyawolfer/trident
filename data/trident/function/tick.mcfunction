@@ -237,6 +237,8 @@ execute as @e[type=item, nbt={Item:{id:"minecraft:chorus_fruit"}}] at @s if bloc
 execute as @e[type=item, nbt={Item:{id:"minecraft:chorus_fruit"}}] at @s if block ~ ~-1 ~ minecraft:obsidian if block ~ ~ ~-1 minecraft:end_gateway run kill @s
 
 
+function trident:one_wing_elytra/check_frame
+
 
 
 execute as @a[tag=banned] run gamemode spectator @s
